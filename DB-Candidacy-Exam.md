@@ -71,8 +71,7 @@ For the papers, you should
 
 ## Resources
 
-* Official rules: https://www.cs.columbia.edu/education/phd/requirements/candidacy/
-* John Paparrizos's list: http://www1.cs.columbia.edu/~jopa/Qual2015.html
-* Fotis Psallidas' list: http://www.cs.columbia.edu/~fotis/quals.html
-* The Redbook http://www.redbook.io/
+* [Columbia CS Official rules](https://www.cs.columbia.edu/education/phd/requirements/candidacy/)
+* [Past reading lists](https://github.com/cudbg/cudbg-internal/tree/master/candidacy)
+* [The Redbook](http://www.redbook.io/)
 
