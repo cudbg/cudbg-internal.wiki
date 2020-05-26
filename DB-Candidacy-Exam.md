@@ -74,4 +74,5 @@ For the papers, you should
 * [Columbia CS Official rules](https://www.cs.columbia.edu/education/phd/requirements/candidacy/)
 * [Past reading lists](https://github.com/cudbg/cudbg-internal/tree/master/candidacy)
 * [The Redbook](http://www.redbook.io/)
+* [RXin's reading list](https://github.com/rxin/db-readings)
 
