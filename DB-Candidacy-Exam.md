@@ -2,7 +2,7 @@
 
 We have found that database students often have many questions regarding the candidacy exam, and learn about it anecdotally through word of mouth.   The purpose of the document is to provide a stable resource,  so database students can better prepare for the candidacy exam.  Each candidacy is different (due to different committee members, different students, different reading lists, etc).  Thus, focus on the spirit of this document rather than treating it literally.  
 
-Our hope is that students will help maintain and curate this document over time.
+**Our hope is that students will help maintain and curate this document over time.**
 
 ## Overview
 
