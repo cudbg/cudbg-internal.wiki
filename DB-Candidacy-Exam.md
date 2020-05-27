@@ -68,6 +68,11 @@ For the papers, you should
 * be able to compare and contrast them with related works
 * how the papers related their subareas, and to database research as a whole
 
+## Additional Advice
+
+Your name
+
+* your advice
 
 ## Resources
 
