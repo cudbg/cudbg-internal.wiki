@@ -80,4 +80,5 @@ Your name
 * [Past reading lists](https://github.com/cudbg/cudbg-internal/tree/master/candidacy)
 * [The Redbook](http://www.redbook.io/)
 * [RXin's reading list](https://github.com/rxin/db-readings)
+* [Shreya's prelim notes](https://www.sh-reya.com/blog/db-prelim-notes/)
 
